@@ -1,3 +1,3 @@
 extends Node2D
-#This makes the background work and maybe will help future stuff for individual columns
+#Might help for future stuff
 var highest_shelf = 1000
