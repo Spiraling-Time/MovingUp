@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://dbhvwrw7q58hb"]
+
+[ext_resource type="Script" uid="uid://bj3ut1gyjp8tf" path="res://Game Stuff/Code/column_handler.gd" id="1_343jq"]
+[ext_resource type="Script" uid="uid://dxoedqgshrwss" path="res://Game Stuff/Code/column.gd" id="2_8yp71"]
+
+[node name="columnHandler" type="Node2D" unique_id=314846924]
+script = ExtResource("1_343jq")
+
+[node name="column3" type="Node2D" parent="." unique_id=263148752]
+position = Vector2(-180, 0)
+script = ExtResource("2_8yp71")
+
+[node name="column4" type="Node2D" parent="." unique_id=1093471608]
+position = Vector2(-120, 0)
+script = ExtResource("2_8yp71")
+
+[node name="column5" type="Node2D" parent="." unique_id=1529423892]
+position = Vector2(-60, 0)
+script = ExtResource("2_8yp71")
+
+[node name="column6" type="Node2D" parent="." unique_id=958383821]
+script = ExtResource("2_8yp71")
+
+[node name="column7" type="Node2D" parent="." unique_id=1831924315]
+position = Vector2(60, 0)
+script = ExtResource("2_8yp71")
+
+[node name="column8" type="Node2D" parent="." unique_id=1048560902]
+position = Vector2(120, 0)
+script = ExtResource("2_8yp71")
+
+[node name="column9" type="Node2D" parent="." unique_id=2068188989]
+position = Vector2(180, 0)
+script = ExtResource("2_8yp71")

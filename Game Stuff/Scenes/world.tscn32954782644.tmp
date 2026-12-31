@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cykxtiwnw3cmc"]
+
+[ext_resource type="Script" uid="uid://dwo36jeomg1jb" path="res://Game Stuff/Code/world.gd" id="1_a1w2j"]
+[ext_resource type="PackedScene" uid="uid://b31t0fd0dbhjy" path="res://Game Stuff/Scenes/nubert.tscn" id="1_wajsh"]
+[ext_resource type="PackedScene" uid="uid://dbhvwrw7q58hb" path="res://Game Stuff/Scenes/column_handler.tscn" id="3_f87rk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4guts"]
+size = Vector2(14, 240)
+
+[node name="world" type="Node2D" unique_id=771776234]
+script = ExtResource("1_a1w2j")
+
+[node name="nubert" parent="." unique_id=141710052 instance=ExtResource("1_wajsh")]
+position = Vector2(0, 26)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1032192606]
+zoom = Vector2(2, 2)
+limit_enabled = false
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Camera2D" unique_id=664783156]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/StaticBody2D" unique_id=909745354]
+position = Vector2(167, 0)
+shape = SubResource("RectangleShape2D_4guts")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Camera2D/StaticBody2D" unique_id=1280783216]
+position = Vector2(-167, 0)
+shape = SubResource("RectangleShape2D_4guts")
+
+[node name="backgroundHandler" parent="." unique_id=295312059 instance=ExtResource("3_f87rk")]
+type = "background"
+
+[node name="shelfHandler" parent="." unique_id=776338960 instance=ExtResource("3_f87rk")]
+type = "shelf"

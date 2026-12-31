@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cggk0gfcpwc1d"]
+
+[ext_resource type="PackedScene" uid="uid://dbhvwrw7q58hb" path="res://Game Stuff/Scenes/column_handler.tscn" id="1_8vdjp"]
+
+[node name="bookshelf_scroll" type="Node2D" unique_id=1321641337]
+
+[node name="columnHandler" parent="." unique_id=295312059 instance=ExtResource("1_8vdjp")]
+
+[node name="shelf_spawn" type="Timer" parent="." unique_id=129909236]
+wait_time = 3.0

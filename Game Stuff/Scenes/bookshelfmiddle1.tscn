@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://coy4gakw57v5d"]
+
+[ext_resource type="Texture2D" uid="uid://bmwpw7q35ejlx" path="res://Game Stuff/Assets/bookshelf/sprite-2-4.png" id="1_tovpr"]
+[ext_resource type="Texture2D" uid="uid://d0t2k1x2bfxxc" path="res://Game Stuff/Assets/bookshelf/sprite-2-5.png" id="2_b6kr6"]
+[ext_resource type="Texture2D" uid="uid://cciqdhcufdygy" path="res://Game Stuff/Assets/bookshelf/sprite-2-6.png" id="3_xuxdu"]
+
+[node name="bookshelf" type="Node2D" unique_id=1646156345]
+y_sort_enabled = true
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=1901709270]
+position = Vector2(-20, 0)
+texture = ExtResource("1_tovpr")
+
+[node name="Sprite2D8" type="Sprite2D" parent="." unique_id=94619404]
+texture = ExtResource("2_b6kr6")
+
+[node name="Sprite2D9" type="Sprite2D" parent="." unique_id=1756733214]
+position = Vector2(20, 0)
+texture = ExtResource("3_xuxdu")
