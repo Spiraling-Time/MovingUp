@@ -3,6 +3,8 @@ extends CharacterBody2D
 var speed = 300.0
 var jump_speed = -400.0
 
+@onready var boot = $Sprite2D2
+
 #Godot documented gravity script with modifications
 func _physics_process(delta):
 	# Add the gravity.
@@ -17,3 +19,11 @@ func _physics_process(delta):
 	velocity.x = direction * speed
 
 	move_and_slide()
+
+func _process(delta: float) -> void:
+	if Input.get_axis("left", "right") > 0.0:
+		boot.flip_h = true
+		boot.position.x = 7.0
+	elif Input.get_axis("left", "right") < 0.0:
+		boot.flip_h = false
+		boot.position.x = -7.0

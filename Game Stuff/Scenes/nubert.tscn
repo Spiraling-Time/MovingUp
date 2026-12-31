@@ -1,17 +1,28 @@
 [gd_scene format=3 uid="uid://b31t0fd0dbhjy"]
 
-[ext_resource type="Texture2D" uid="uid://balw1e3dfbfbk" path="res://Game Stuff/Assets/Nubert_overworld.png" id="1_au1nc"]
 [ext_resource type="Script" uid="uid://choinj38agx8m" path="res://Game Stuff/Code/nubert.gd" id="1_lm7ui"]
+[ext_resource type="Texture2D" uid="uid://c2gubjo54uquf" path="res://Game Stuff/Assets/nubert1.png" id="2_lm7ui"]
+[ext_resource type="Texture2D" uid="uid://n3v7lmtt24x" path="res://Game Stuff/Assets/boot1.png" id="3_ph46s"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4guts"]
-size = Vector2(44, 34)
+size = Vector2(26, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lm7ui"]
+atlas = ExtResource("3_ph46s")
+region = Rect2(0, 109.5, 50, 60.5)
 
 [node name="nubert" type="CharacterBody2D" unique_id=141710052]
 z_index = 3
 script = ExtResource("1_lm7ui")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1553330870]
+position = Vector2(0, 39.5)
 shape = SubResource("RectangleShape2D_4guts")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=381647902]
-texture = ExtResource("1_au1nc")
+[node name="Sprite2D1" type="Sprite2D" parent="." unique_id=381647902]
+position = Vector2(0, -4)
+texture = ExtResource("2_lm7ui")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1750846882]
+position = Vector2(-7, 30)
+texture = SubResource("AtlasTexture_lm7ui")

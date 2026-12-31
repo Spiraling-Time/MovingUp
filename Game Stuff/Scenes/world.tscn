@@ -11,7 +11,7 @@ size = Vector2(14, 240)
 script = ExtResource("1_a1w2j")
 
 [node name="nubert" parent="." unique_id=141710052 instance=ExtResource("1_wajsh")]
-position = Vector2(0, 26)
+position = Vector2(0, -32)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1032192606]
 zoom = Vector2(2, 2)

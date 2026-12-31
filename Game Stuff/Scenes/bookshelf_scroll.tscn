@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cggk0gfcpwc1d"]
+
+[ext_resource type="Script" uid="uid://bj3ut1gyjp8tf" path="res://Game Stuff/Code/column_handler.gd" id="1_toatj"]
+
+[node name="bookshelf_scroll" type="Node2D" unique_id=1321641337]
+script = ExtResource("1_toatj")
+type = "background"
+
+[node name="shelf_spawn" type="Timer" parent="." unique_id=129909236]
+wait_time = 0.5
+
+[connection signal="timeout" from="shelf_spawn" to="." method="_on_shelf_spawn_timeout"]

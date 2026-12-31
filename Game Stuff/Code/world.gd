@@ -13,7 +13,7 @@ func _ready() -> void:
 	randomize()
 
 
-func _physics_process(delta: float) -> void:
+func _process(delta: float) -> void:
 	if nubert.global_position.y - camera.global_position.y < -80:
 		camera.position.y -= delta*120.0
 	else:

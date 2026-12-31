@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dilxueyjvsw" path="res://Game Stuff/Assets/bookshelf/sprite-1-6.png" id="3_3yfrt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4guts"]
-size = Vector2(60, 20)
+size = Vector2(60, 14)
 
 [node name="bookshelf" type="CharacterBody2D" unique_id=1056228025]
 z_index = 2
@@ -23,5 +23,6 @@ position = Vector2(20, 0)
 texture = ExtResource("3_3yfrt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2059104640]
+position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_4guts")
 one_way_collision = true
