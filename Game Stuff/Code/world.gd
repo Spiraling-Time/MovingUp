@@ -1,5 +1,7 @@
 extends Node2D
 
+const CAM_SPEED = 15.0
+
 @onready var camera = $Camera2D
 
 @onready var nubert = $nubert
@@ -7,18 +9,41 @@ extends Node2D
 @onready var bgHandler = $backgroundHandler
 @onready var shHandler = $shelfHandler
 
+@onready var scoreLabel = $CanvasLayer/Score
+
+
+@onready var bgMusic = $AudioStreamPlayer
+
 var prev_pos = 0
+
+var score = 0
 
 func _ready() -> void:
 	randomize()
+	
+	scoreLabel.text = str(score)
+	
+	bgMusic.play()
 
 
 func _process(delta: float) -> void:
+	#camera
 	if nubert.global_position.y - camera.global_position.y < -80:
-		camera.position.y -= delta*120.0
+		camera.position.y -= delta*CAM_SPEED*4
 	else:
-		camera.position.y -= delta*60.0
+		camera.position.y -= delta*CAM_SPEED
+	var dif = camera.global_position.y - prev_pos
 	if camera.global_position.y - prev_pos <= -20:
-		prev_pos = camera.global_position.y
-		bgHandler.cam_update()
-		shHandler.cam_update()
+		var laps = floor(dif/-20.0)
+		for i in range(laps+1):
+			prev_pos = camera.global_position.y
+			score += 1
+			await bgHandler.cam_update()
+			await shHandler.cam_update()
+	score = int(camera.position.y/-10)
+	scoreLabel.text = str(score)
+
+
+
+func _on_audio_stream_player_finished() -> void:
+	bgMusic.play()

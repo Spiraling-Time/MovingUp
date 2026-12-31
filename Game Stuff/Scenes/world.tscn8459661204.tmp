@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://cykxtiwnw3cmc"]
+
+[ext_resource type="Script" uid="uid://dwo36jeomg1jb" path="res://Game Stuff/Code/world.gd" id="1_a1w2j"]
+[ext_resource type="PackedScene" uid="uid://b31t0fd0dbhjy" path="res://Game Stuff/Scenes/nubert.tscn" id="1_wajsh"]
+[ext_resource type="PackedScene" uid="uid://dbhvwrw7q58hb" path="res://Game Stuff/Scenes/column_handler.tscn" id="3_f87rk"]
+[ext_resource type="FontFile" uid="uid://gyxcwejg56en" path="res://Game Stuff/Fonts/8bitoperator.otf" id="4_1xivv"]
+[ext_resource type="AudioStream" uid="uid://qutchndlx0jc" path="res://Game Stuff/Music/Inappropriate Recycling - Toby Fox.mp3" id="5_51hl3"]
+[ext_resource type="Script" uid="uid://c3bde6uaqu8j3" path="res://Game Stuff/Code/input_box.gd" id="6_dy18c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4guts"]
+size = Vector2(14, 240)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4guts"]
+font = ExtResource("4_1xivv")
+font_size = 64
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wogqy"]
+bg_color = Color(0, 0, 0, 1)
+border_width_top = 2
+border_color = Color(1, 1, 1, 1)
+anti_aliasing = false
+
+[node name="world" type="Node2D" unique_id=771776234]
+script = ExtResource("1_a1w2j")
+
+[node name="nubert" parent="." unique_id=141710052 instance=ExtResource("1_wajsh")]
+position = Vector2(0, -32)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1032192606]
+zoom = Vector2(2, 2)
+limit_enabled = false
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Camera2D" unique_id=664783156]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/StaticBody2D" unique_id=909745354]
+position = Vector2(167, 0)
+shape = SubResource("RectangleShape2D_4guts")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Camera2D/StaticBody2D" unique_id=1280783216]
+position = Vector2(-167, 0)
+shape = SubResource("RectangleShape2D_4guts")
+
+[node name="backgroundHandler" parent="." unique_id=295312059 instance=ExtResource("3_f87rk")]
+type = "background"
+
+[node name="shelfHandler" parent="." unique_id=776338960 instance=ExtResource("3_f87rk")]
+type = "shelf"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1789188638]
+
+[node name="Score" type="Label" parent="CanvasLayer" unique_id=925781290]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 32.0
+grow_horizontal = 2
+text = "100"
+label_settings = SubResource("LabelSettings_4guts")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InputBox" type="LineEdit" parent="CanvasLayer" unique_id=1719259240]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -31.0
+offset_right = 320.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_1xivv")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_wogqy")
+theme_override_styles/focus = SubResource("StyleBoxFlat_wogqy")
+placeholder_text = "Try \"Move Up\""
+alignment = 1
+keep_editing_on_text_submit = true
+emoji_menu_enabled = false
+script = ExtResource("6_dy18c")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1851380710]
+stream = ExtResource("5_51hl3")
+
+[connection signal="focus_exited" from="CanvasLayer/InputBox" to="CanvasLayer/InputBox" method="_on_focus_exited"]
+[connection signal="text_submitted" from="CanvasLayer/InputBox" to="CanvasLayer/InputBox" method="_on_text_submitted"]
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]

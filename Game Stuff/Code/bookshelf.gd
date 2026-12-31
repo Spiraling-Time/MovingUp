@@ -16,7 +16,6 @@ func _ready() -> void:
 
 func run(type):
 	if type == "background":
-		var pos = global_position.y
 		#Make background run smoothly and efficiently hopefully
 		var rand = randi_range(1,3)
 		var new_middle = get("middle" + str(rand)).instantiate()

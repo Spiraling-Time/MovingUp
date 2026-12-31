@@ -26,3 +26,8 @@ texture = ExtResource("2_lm7ui")
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1750846882]
 position = Vector2(-7, 30)
 texture = SubResource("AtlasTexture_lm7ui")
+
+[node name="pressed" type="Timer" parent="." unique_id=1027547262]
+wait_time = 0.5
+
+[connection signal="timeout" from="pressed" to="." method="_on_pressed_timeout"]
