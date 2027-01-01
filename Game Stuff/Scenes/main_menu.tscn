@@ -1,0 +1,310 @@
+[gd_scene format=3 uid="uid://00e3g6idkfu"]
+
+[ext_resource type="PackedScene" uid="uid://coy4gakw57v5d" path="res://Game Stuff/Scenes/bookshelfmiddle1.tscn" id="1_5cq51"]
+[ext_resource type="Script" uid="uid://c6q42s7gtuytm" path="res://Game Stuff/Code/main_menu.gd" id="1_43663"]
+[ext_resource type="PackedScene" uid="uid://v7iepa3vgk8y" path="res://Game Stuff/Scenes/bookshelfmiddle2.tscn" id="2_43663"]
+[ext_resource type="PackedScene" uid="uid://dngh0moxbtxk" path="res://Game Stuff/Scenes/bookshelfmiddle3.tscn" id="3_f3aoi"]
+[ext_resource type="Texture2D" uid="uid://bqh84t713kbgs" path="res://Game Stuff/Assets/nubert2.png" id="5_f3aoi"]
+[ext_resource type="FontFile" uid="uid://gyxcwejg56en" path="res://Game Stuff/Fonts/8bitoperator.otf" id="6_b6nee"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qe3jc"]
+bg_color = Color(0, 0, 0, 1)
+border_width_top = 2
+border_color = Color(1, 1, 1, 1)
+anti_aliasing = false
+
+[node name="Main Menu" type="Node2D" unique_id=2135875950]
+script = ExtResource("1_43663")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=430759076]
+z_index = 1
+zoom = Vector2(2, 2)
+
+[node name="bg" type="Parallax2D" parent="." unique_id=1114978208]
+repeat_size = Vector2(0, 240)
+autoscroll = Vector2(0, -120)
+ignore_camera_scroll = true
+
+[node name="bg1" type="Node2D" parent="bg" unique_id=360268189]
+
+[node name="bookshelf1" parent="bg/bg1" unique_id=1646156345 instance=ExtResource("1_5cq51")]
+position = Vector2(0, -110)
+
+[node name="bookshelf2" parent="bg/bg1" unique_id=1433517034 instance=ExtResource("2_43663")]
+position = Vector2(0, -90)
+
+[node name="bookshelf3" parent="bg/bg1" unique_id=75904465 instance=ExtResource("3_f3aoi")]
+position = Vector2(0, -70)
+
+[node name="bookshelf4" parent="bg/bg1" unique_id=543913060 instance=ExtResource("1_5cq51")]
+position = Vector2(0, -50)
+
+[node name="bookshelf5" parent="bg/bg1" unique_id=1158702003 instance=ExtResource("2_43663")]
+position = Vector2(0, -30)
+
+[node name="bookshelf6" parent="bg/bg1" unique_id=1442669913 instance=ExtResource("3_f3aoi")]
+position = Vector2(0, -10)
+
+[node name="bookshelf7" parent="bg/bg1" unique_id=2095160250 instance=ExtResource("1_5cq51")]
+position = Vector2(0, 10)
+
+[node name="bookshelf8" parent="bg/bg1" unique_id=688032966 instance=ExtResource("2_43663")]
+position = Vector2(0, 30)
+
+[node name="bookshelf9" parent="bg/bg1" unique_id=1789110414 instance=ExtResource("3_f3aoi")]
+position = Vector2(0, 50)
+
+[node name="bookshelf10" parent="bg/bg1" unique_id=227746302 instance=ExtResource("1_5cq51")]
+position = Vector2(0, 70)
+
+[node name="bookshelf11" parent="bg/bg1" unique_id=927301320 instance=ExtResource("2_43663")]
+position = Vector2(0, 90)
+
+[node name="bookshelf12" parent="bg/bg1" unique_id=997460848 instance=ExtResource("3_f3aoi")]
+position = Vector2(0, 110)
+
+[node name="bookshelf13" parent="bg/bg1" unique_id=426799519 instance=ExtResource("1_5cq51")]
+position = Vector2(-59, -110)
+
+[node name="bookshelf14" parent="bg/bg1" unique_id=722483720 instance=ExtResource("2_43663")]
+position = Vector2(-59, -90)
+
+[node name="bookshelf15" parent="bg/bg1" unique_id=1456985312 instance=ExtResource("3_f3aoi")]
+position = Vector2(-59, -70)
+
+[node name="bookshelf16" parent="bg/bg1" unique_id=348491842 instance=ExtResource("1_5cq51")]
+position = Vector2(-59, -50)
+
+[node name="bookshelf17" parent="bg/bg1" unique_id=137213284 instance=ExtResource("2_43663")]
+position = Vector2(-59, -30)
+
+[node name="bookshelf18" parent="bg/bg1" unique_id=547453739 instance=ExtResource("3_f3aoi")]
+position = Vector2(-59, -10)
+
+[node name="bookshelf19" parent="bg/bg1" unique_id=819266180 instance=ExtResource("1_5cq51")]
+position = Vector2(-59, 10)
+
+[node name="bookshelf20" parent="bg/bg1" unique_id=639434646 instance=ExtResource("2_43663")]
+position = Vector2(-59, 30)
+
+[node name="bookshelf21" parent="bg/bg1" unique_id=475141459 instance=ExtResource("3_f3aoi")]
+position = Vector2(-59, 50)
+
+[node name="bookshelf22" parent="bg/bg1" unique_id=2024820296 instance=ExtResource("1_5cq51")]
+position = Vector2(-59, 70)
+
+[node name="bookshelf23" parent="bg/bg1" unique_id=2100021367 instance=ExtResource("2_43663")]
+position = Vector2(-59, 90)
+
+[node name="bookshelf24" parent="bg/bg1" unique_id=796976750 instance=ExtResource("3_f3aoi")]
+position = Vector2(-59, 110)
+
+[node name="bookshelf25" parent="bg/bg1" unique_id=1254658875 instance=ExtResource("1_5cq51")]
+position = Vector2(-118, -110)
+
+[node name="bookshelf26" parent="bg/bg1" unique_id=1385690625 instance=ExtResource("2_43663")]
+position = Vector2(-118, -90)
+
+[node name="bookshelf27" parent="bg/bg1" unique_id=433817017 instance=ExtResource("3_f3aoi")]
+position = Vector2(-118, -70)
+
+[node name="bookshelf28" parent="bg/bg1" unique_id=179362133 instance=ExtResource("1_5cq51")]
+position = Vector2(-118, -50)
+
+[node name="bookshelf29" parent="bg/bg1" unique_id=1374284989 instance=ExtResource("2_43663")]
+position = Vector2(-118, -30)
+
+[node name="bookshelf30" parent="bg/bg1" unique_id=391591959 instance=ExtResource("3_f3aoi")]
+position = Vector2(-118, -10)
+
+[node name="bookshelf31" parent="bg/bg1" unique_id=903966947 instance=ExtResource("1_5cq51")]
+position = Vector2(-118, 10)
+
+[node name="bookshelf32" parent="bg/bg1" unique_id=59768135 instance=ExtResource("2_43663")]
+position = Vector2(-118, 30)
+
+[node name="bookshelf33" parent="bg/bg1" unique_id=62212692 instance=ExtResource("3_f3aoi")]
+position = Vector2(-118, 50)
+
+[node name="bookshelf34" parent="bg/bg1" unique_id=1100121825 instance=ExtResource("1_5cq51")]
+position = Vector2(-118, 70)
+
+[node name="bookshelf35" parent="bg/bg1" unique_id=1434542102 instance=ExtResource("2_43663")]
+position = Vector2(-118, 90)
+
+[node name="bookshelf36" parent="bg/bg1" unique_id=782897416 instance=ExtResource("3_f3aoi")]
+position = Vector2(-118, 110)
+
+[node name="bookshelf37" parent="bg/bg1" unique_id=291278779 instance=ExtResource("1_5cq51")]
+position = Vector2(-177, -110)
+
+[node name="bookshelf38" parent="bg/bg1" unique_id=283835752 instance=ExtResource("2_43663")]
+position = Vector2(-177, -90)
+
+[node name="bookshelf39" parent="bg/bg1" unique_id=1345912715 instance=ExtResource("3_f3aoi")]
+position = Vector2(-177, -70)
+
+[node name="bookshelf40" parent="bg/bg1" unique_id=1570834357 instance=ExtResource("1_5cq51")]
+position = Vector2(-177, -50)
+
+[node name="bookshelf41" parent="bg/bg1" unique_id=2005034088 instance=ExtResource("2_43663")]
+position = Vector2(-177, -30)
+
+[node name="bookshelf42" parent="bg/bg1" unique_id=941571407 instance=ExtResource("3_f3aoi")]
+position = Vector2(-177, -10)
+
+[node name="bookshelf43" parent="bg/bg1" unique_id=423223975 instance=ExtResource("1_5cq51")]
+position = Vector2(-177, 10)
+
+[node name="bookshelf44" parent="bg/bg1" unique_id=341063866 instance=ExtResource("2_43663")]
+position = Vector2(-177, 30)
+
+[node name="bookshelf45" parent="bg/bg1" unique_id=725290178 instance=ExtResource("3_f3aoi")]
+position = Vector2(-177, 50)
+
+[node name="bookshelf46" parent="bg/bg1" unique_id=1975548172 instance=ExtResource("1_5cq51")]
+position = Vector2(-177, 70)
+
+[node name="bookshelf47" parent="bg/bg1" unique_id=208587356 instance=ExtResource("2_43663")]
+position = Vector2(-177, 90)
+
+[node name="bookshelf48" parent="bg/bg1" unique_id=662490984 instance=ExtResource("3_f3aoi")]
+position = Vector2(-177, 110)
+
+[node name="bookshelf49" parent="bg/bg1" unique_id=1049052553 instance=ExtResource("1_5cq51")]
+position = Vector2(177, -110)
+
+[node name="bookshelf50" parent="bg/bg1" unique_id=388220714 instance=ExtResource("2_43663")]
+position = Vector2(177, -90)
+
+[node name="bookshelf51" parent="bg/bg1" unique_id=1395309786 instance=ExtResource("3_f3aoi")]
+position = Vector2(177, -70)
+
+[node name="bookshelf52" parent="bg/bg1" unique_id=482902136 instance=ExtResource("1_5cq51")]
+position = Vector2(177, -50)
+
+[node name="bookshelf53" parent="bg/bg1" unique_id=588928045 instance=ExtResource("2_43663")]
+position = Vector2(177, -30)
+
+[node name="bookshelf54" parent="bg/bg1" unique_id=404139373 instance=ExtResource("3_f3aoi")]
+position = Vector2(177, -10)
+
+[node name="bookshelf55" parent="bg/bg1" unique_id=1942673113 instance=ExtResource("1_5cq51")]
+position = Vector2(177, 10)
+
+[node name="bookshelf56" parent="bg/bg1" unique_id=2035455458 instance=ExtResource("2_43663")]
+position = Vector2(177, 30)
+
+[node name="bookshelf57" parent="bg/bg1" unique_id=1978872837 instance=ExtResource("3_f3aoi")]
+position = Vector2(177, 50)
+
+[node name="bookshelf58" parent="bg/bg1" unique_id=1018932686 instance=ExtResource("1_5cq51")]
+position = Vector2(177, 70)
+
+[node name="bookshelf59" parent="bg/bg1" unique_id=2105860623 instance=ExtResource("2_43663")]
+position = Vector2(177, 90)
+
+[node name="bookshelf60" parent="bg/bg1" unique_id=670930759 instance=ExtResource("3_f3aoi")]
+position = Vector2(177, 110)
+
+[node name="bookshelf61" parent="bg/bg1" unique_id=1468200403 instance=ExtResource("1_5cq51")]
+position = Vector2(118, -110)
+
+[node name="bookshelf62" parent="bg/bg1" unique_id=2132593963 instance=ExtResource("2_43663")]
+position = Vector2(118, -90)
+
+[node name="bookshelf63" parent="bg/bg1" unique_id=1235674726 instance=ExtResource("3_f3aoi")]
+position = Vector2(118, -70)
+
+[node name="bookshelf64" parent="bg/bg1" unique_id=1115996753 instance=ExtResource("1_5cq51")]
+position = Vector2(118, -50)
+
+[node name="bookshelf65" parent="bg/bg1" unique_id=1037259635 instance=ExtResource("2_43663")]
+position = Vector2(118, -30)
+
+[node name="bookshelf66" parent="bg/bg1" unique_id=713208373 instance=ExtResource("3_f3aoi")]
+position = Vector2(118, -10)
+
+[node name="bookshelf67" parent="bg/bg1" unique_id=717635297 instance=ExtResource("1_5cq51")]
+position = Vector2(118, 10)
+
+[node name="bookshelf68" parent="bg/bg1" unique_id=2099320169 instance=ExtResource("2_43663")]
+position = Vector2(118, 30)
+
+[node name="bookshelf69" parent="bg/bg1" unique_id=2112447939 instance=ExtResource("3_f3aoi")]
+position = Vector2(118, 50)
+
+[node name="bookshelf70" parent="bg/bg1" unique_id=233636112 instance=ExtResource("1_5cq51")]
+position = Vector2(118, 70)
+
+[node name="bookshelf71" parent="bg/bg1" unique_id=434298673 instance=ExtResource("2_43663")]
+position = Vector2(118, 90)
+
+[node name="bookshelf72" parent="bg/bg1" unique_id=530432515 instance=ExtResource("3_f3aoi")]
+position = Vector2(118, 110)
+
+[node name="bookshelf73" parent="bg/bg1" unique_id=252065536 instance=ExtResource("1_5cq51")]
+position = Vector2(59, -110)
+
+[node name="bookshelf74" parent="bg/bg1" unique_id=406136308 instance=ExtResource("2_43663")]
+position = Vector2(59, -90)
+
+[node name="bookshelf75" parent="bg/bg1" unique_id=1480577716 instance=ExtResource("3_f3aoi")]
+position = Vector2(59, -70)
+
+[node name="bookshelf76" parent="bg/bg1" unique_id=1295307097 instance=ExtResource("1_5cq51")]
+position = Vector2(59, -50)
+
+[node name="bookshelf77" parent="bg/bg1" unique_id=743707419 instance=ExtResource("2_43663")]
+position = Vector2(59, -30)
+
+[node name="bookshelf78" parent="bg/bg1" unique_id=790281852 instance=ExtResource("3_f3aoi")]
+position = Vector2(59, -10)
+
+[node name="bookshelf79" parent="bg/bg1" unique_id=1563409948 instance=ExtResource("1_5cq51")]
+position = Vector2(59, 10)
+
+[node name="bookshelf80" parent="bg/bg1" unique_id=1026690310 instance=ExtResource("2_43663")]
+position = Vector2(59, 30)
+
+[node name="bookshelf81" parent="bg/bg1" unique_id=1246077571 instance=ExtResource("3_f3aoi")]
+position = Vector2(59, 50)
+
+[node name="bookshelf82" parent="bg/bg1" unique_id=1905911866 instance=ExtResource("1_5cq51")]
+position = Vector2(59, 70)
+
+[node name="bookshelf83" parent="bg/bg1" unique_id=1482461399 instance=ExtResource("2_43663")]
+position = Vector2(59, 90)
+
+[node name="bookshelf84" parent="bg/bg1" unique_id=458766114 instance=ExtResource("3_f3aoi")]
+position = Vector2(59, 110)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=622066158]
+position = Vector2(0, -143)
+rotation = 3.1415927
+texture = ExtResource("5_f3aoi")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=61374081]
+
+[node name="InputBox" type="LineEdit" parent="CanvasLayer" unique_id=471670903]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -31.0
+offset_right = 320.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_b6nee")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_qe3jc")
+theme_override_styles/focus = SubResource("StyleBoxFlat_qe3jc")
+placeholder_text = "Enter Start to Begin"
+alignment = 1
+keep_editing_on_text_submit = true
+emoji_menu_enabled = false
+
+[connection signal="focus_exited" from="CanvasLayer/InputBox" to="CanvasLayer/InputBox" method="_on_focus_exited"]
+[connection signal="text_submitted" from="CanvasLayer/InputBox" to="." method="_on_input_box_text_submitted"]

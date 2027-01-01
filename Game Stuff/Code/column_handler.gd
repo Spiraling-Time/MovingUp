@@ -46,7 +46,7 @@ func create_shelves(y, highest: bool = true, all: bool = false):
 			#picks any, an edge, or nothing
 			var new_rand = randi_range(0,6)
 			if new_rand == 0:
-				for i in range(randi_range(1,2)):
+				for i in range(randi_range(1,5)):
 					rand.append(numbers.pop_at(randi() % numbers.size()))
 			elif new_rand <3:
 				if randi_range(0,1) == 0:
@@ -85,7 +85,12 @@ func create_shelves(y, highest: bool = true, all: bool = false):
 				highestShelf = min(highestShelf, pos)
 			new_bookshelf.run(type)
 	#Make spawned things align correctly so overlap isn't bad
-	await get_tree().process_frame
+	var tree := get_tree()
+	if tree == null or not is_inside_tree():
+		return
+	await tree.process_frame
+	if not is_inside_tree():
+		return
 	for children in childs:
 		if children.get_child_count() > 0:
 			children.get_child(0).modulate.a = 1.0

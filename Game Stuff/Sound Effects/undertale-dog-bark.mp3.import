@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://deok4uf1nq4t1"
+path="res://.godot/imported/undertale-dog-bark.mp3-b7635008bc0644bc35e07ba2cf149a0b.mp3str"
+
+[deps]
+
+source_file="res://Game Stuff/Sound Effects/undertale-dog-bark.mp3"
+dest_files=["res://.godot/imported/undertale-dog-bark.mp3-b7635008bc0644bc35e07ba2cf149a0b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cgty623wt8d3u"]
+
+[ext_resource type="Script" uid="uid://cqmedcpm8bqd" path="res://Game Stuff/Code/dog.gd" id="1_1dwjp"]
+[ext_resource type="Texture2D" uid="uid://cgy8eesmb7p5u" path="res://Game Stuff/Assets/AnnoyingDog.png" id="2_1dwjp"]
+[ext_resource type="AudioStream" uid="uid://deok4uf1nq4t1" path="res://Game Stuff/Sound Effects/undertale-dog-bark.mp3" id="3_whd2d"]
+
+[node name="Dog" type="Node2D" unique_id=126531734]
+z_index = 5
+script = ExtResource("1_1dwjp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1481767519]
+texture = ExtResource("2_1dwjp")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1363777065]
+stream = ExtResource("3_whd2d")
+volume_db = 14.0

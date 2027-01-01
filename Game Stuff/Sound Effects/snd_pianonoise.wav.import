@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bal0d1u78l1ei"
+path="res://.godot/imported/snd_pianonoise.wav-5f1a0e8f5b8dff4b170f7a1c4c6e40c8.sample"
+
+[deps]
+
+source_file="res://Game Stuff/Sound Effects/snd_pianonoise.wav"
+dest_files=["res://.godot/imported/snd_pianonoise.wav-5f1a0e8f5b8dff4b170f7a1c4c6e40c8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

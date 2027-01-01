@@ -11,6 +11,9 @@ size = Vector2(26, 17)
 atlas = ExtResource("3_ph46s")
 region = Rect2(0, 109.5, 50, 60.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ph46s"]
+size = Vector2(15, 9)
+
 [node name="nubert" type="CharacterBody2D" unique_id=141710052]
 z_index = 3
 script = ExtResource("1_lm7ui")
@@ -29,5 +32,14 @@ texture = SubResource("AtlasTexture_lm7ui")
 
 [node name="pressed" type="Timer" parent="." unique_id=1027547262]
 wait_time = 0.5
+one_shot = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1552074593]
+collision_layer = 2
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=297721140]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_ph46s")
 
 [connection signal="timeout" from="pressed" to="." method="_on_pressed_timeout"]

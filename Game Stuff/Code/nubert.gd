@@ -12,6 +12,7 @@ var direction = 0.0
 
 @onready var boot = $Sprite2D2
 @onready var timer = $pressed
+@onready var camera = $"../Camera2D"
 
 #Godot documented gravity script with modifications
 func _physics_process(delta):
@@ -37,6 +38,8 @@ func _physics_process(delta):
 	else:
 		velocity.x = move_toward(velocity.x, 0.0, FRICTION * delta)
 	move_and_slide()
+	if global_position.y-132.0 > camera.global_position.y:
+		get_tree().current_scene.get_node("transition").end_game()
 
 func _on_pressed_timeout() -> void:
 	direction = 0.0

@@ -18,8 +18,10 @@ var prev_pos = 0
 
 var score = 0
 
-func _ready() -> void:
-	randomize()
+var done:bool = false
+
+func _ready() -> void:	
+	get_tree().paused = true
 	
 	scoreLabel.text = str(score)
 	
@@ -32,18 +34,23 @@ func _process(delta: float) -> void:
 		camera.position.y -= delta*CAM_SPEED*4
 	else:
 		camera.position.y -= delta*CAM_SPEED
-	var dif = camera.global_position.y - prev_pos
 	if camera.global_position.y - prev_pos <= -20:
-		var laps = floor(dif/-20.0)
-		for i in range(laps+1):
-			prev_pos = camera.global_position.y
-			score += 1
-			await bgHandler.cam_update()
-			await shHandler.cam_update()
+		#var laps = floor(dif/-20.0)
+		#for i in range(laps+1):
+		prev_pos = camera.global_position.y
+		await bgHandler.cam_update()
+		await shHandler.cam_update()
 	score = int(camera.position.y/-10)
 	scoreLabel.text = str(score)
 
 
-
 func _on_audio_stream_player_finished() -> void:
 	bgMusic.play()
+
+func game_over():
+	if !done:
+		done = true
+		nubert.rotation_degrees = 180
+		nubert.get_node("CollisionShape2D").disabled = true
+		nubert.get_node("Area2D/CollisionShape2D").disabled = true
+		$transition.end_game()

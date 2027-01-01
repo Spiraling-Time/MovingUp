@@ -11,9 +11,11 @@ config_version=5
 [application]
 
 config/name="MovingUp"
-run/main_scene="uid://cykxtiwnw3cmc"
+run/main_scene="uid://00e3g6idkfu"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://Game Stuff/Assets/icon.svg"
+run/snap/snap_2d_vertices_to_pixel=true
+run/snap/snap_2d_transforms_to_pixel=true
 
 [display]
 
@@ -24,7 +26,6 @@ window/size/window_height_override=960
 window/stretch/mode="viewport"
 window/stretch/scale_mode="integer"
 window/canvas_textures/default_texture_filter=1
-window/snap/snap_2d_vertices_to_pixel=true
 
 [input]
 

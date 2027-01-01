@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1hqmtfefc007"
-path="res://.godot/imported/piano2.png-e8b28b9c3041a3f306f6da332af9def3.ctex"
+uid="uid://bmofdo4paddd8"
+path="res://.godot/imported/piano1.png-d67ccb4904590e6a3398228b5c381962.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Game Stuff/Assets/piano2.png"
-dest_files=["res://.godot/imported/piano2.png-e8b28b9c3041a3f306f6da332af9def3.ctex"]
+source_file="res://Game Stuff/Assets/pianos/piano1.png"
+dest_files=["res://.godot/imported/piano1.png-d67ccb4904590e6a3398228b5c381962.ctex"]
 
 [params]
 

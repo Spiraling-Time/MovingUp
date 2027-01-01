@@ -3,9 +3,13 @@
 [ext_resource type="Script" uid="uid://dwo36jeomg1jb" path="res://Game Stuff/Code/world.gd" id="1_a1w2j"]
 [ext_resource type="PackedScene" uid="uid://b31t0fd0dbhjy" path="res://Game Stuff/Scenes/nubert.tscn" id="1_wajsh"]
 [ext_resource type="PackedScene" uid="uid://dbhvwrw7q58hb" path="res://Game Stuff/Scenes/column_handler.tscn" id="3_f87rk"]
+[ext_resource type="PackedScene" uid="uid://dxl0aqg5bshal" path="res://Game Stuff/Scenes/piano_handler.tscn" id="3_pbbbu"]
 [ext_resource type="FontFile" uid="uid://gyxcwejg56en" path="res://Game Stuff/Fonts/8bitoperator.otf" id="4_1xivv"]
 [ext_resource type="AudioStream" uid="uid://qutchndlx0jc" path="res://Game Stuff/Music/Inappropriate Recycling - Toby Fox.mp3" id="5_51hl3"]
+[ext_resource type="PackedScene" uid="uid://c2m8pglx70d1c" path="res://Game Stuff/Scenes/dog_handler.tscn" id="5_tq4ur"]
 [ext_resource type="Script" uid="uid://c3bde6uaqu8j3" path="res://Game Stuff/Code/input_box.gd" id="6_dy18c"]
+[ext_resource type="Script" uid="uid://bycwigh6hnwbk" path="res://Game Stuff/Code/transition.gd" id="7_ipn07"]
+[ext_resource type="AudioStream" uid="uid://brs02e2danxg0" path="res://Game Stuff/Sound Effects/LockChime.wav" id="10_ipn07"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4guts"]
 size = Vector2(14, 480)
@@ -27,7 +31,7 @@ anti_aliasing = false
 script = ExtResource("1_a1w2j")
 
 [node name="nubert" parent="." unique_id=141710052 instance=ExtResource("1_wajsh")]
-position = Vector2(0, -32)
+position = Vector2(0, -193)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1032192606]
 zoom = Vector2(2, 2)
@@ -52,6 +56,10 @@ type = "background"
 
 [node name="shelfHandler" parent="." unique_id=776338960 instance=ExtResource("3_f87rk")]
 type = "shelf"
+
+[node name="PianoHandler" parent="." unique_id=1143126911 instance=ExtResource("3_pbbbu")]
+
+[node name="DogHandler" parent="." unique_id=439577959 instance=ExtResource("5_tq4ur")]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1789188638]
 
@@ -92,6 +100,27 @@ script = ExtResource("6_dy18c")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1851380710]
 stream = ExtResource("5_51hl3")
 
+[node name="transition" type="CanvasLayer" parent="." unique_id=1836786956]
+process_mode = 3
+script = ExtResource("7_ipn07")
+
+[node name="Timer" type="Timer" parent="transition" unique_id=934478276]
+wait_time = 0.3
+one_shot = true
+autostart = true
+
+[node name="ColorRect" type="ColorRect" parent="transition" unique_id=1274941930]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="end" type="AudioStreamPlayer" parent="transition" unique_id=1237739579]
+stream = ExtResource("10_ipn07")
+
 [connection signal="focus_exited" from="CanvasLayer/InputBox" to="CanvasLayer/InputBox" method="_on_focus_exited"]
 [connection signal="text_submitted" from="CanvasLayer/InputBox" to="CanvasLayer/InputBox" method="_on_text_submitted"]
 [connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]
+[connection signal="timeout" from="transition/Timer" to="transition" method="_on_timer_timeout"]

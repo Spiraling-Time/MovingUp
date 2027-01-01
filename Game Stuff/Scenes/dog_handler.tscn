@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://c2m8pglx70d1c"]
+
+[ext_resource type="Script" uid="uid://ut0esntchw4c" path="res://Game Stuff/Code/dog_handler.gd" id="1_sxlgs"]
+
+[node name="DogHandler" type="Node2D" unique_id=1143126911]
+script = ExtResource("1_sxlgs")
+
+[node name="Timer" type="Timer" parent="." unique_id=878185023]
+wait_time = 14.0
+one_shot = true
+
+[node name="column4" type="Node2D" parent="." unique_id=1890683848]
+position = Vector2(-120, 0)
+
+[node name="column5" type="Node2D" parent="." unique_id=185347013]
+position = Vector2(-60, 0)
+
+[node name="column6" type="Node2D" parent="." unique_id=1122039697]
+
+[node name="column7" type="Node2D" parent="." unique_id=652084652]
+position = Vector2(60, 0)
+
+[node name="column8" type="Node2D" parent="." unique_id=1236474008]
+position = Vector2(120, 0)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
